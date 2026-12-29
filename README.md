@@ -6,6 +6,21 @@ One ESP32 monitors a model parking bay using an HC-SR04. A 128 × 64 SSD1306 OLE
 
 ![Smart parking wiring guide](hardware/circuit-diagram.svg)
 
+## Components Required
+
+| Quantity | Component | Purpose |
+| --- | --- | --- |
+| 1 | Classic ESP32 DevKit | Controller |
+| 1 | HC-SR04 | Distance measurement |
+| 1 | SSD1306 128×64 I²C OLED (3.3 V compatible) | Parking display; serial works without it |
+| 1 each | Red and green LEDs | Occupancy indicators |
+| 2 | 330 Ω resistors | LED current limits |
+| 2 | 10 kΩ resistors | ECHO divider and buzzer pull-down |
+| 1 | 15 kΩ resistor (1% with divider 10 kΩ) | ECHO divider |
+| 1 | Active-HIGH 3.3 V buzzer module with driver | Alert |
+| 1 | USB cable / suitable USB power supply | Board power and programming |
+| As needed | Breadboard and jumper wires | Low-voltage bench connections |
+
 ## Set up the model
 
 1. Mount the sensor facing a flat backstop about 50 cm away. A model vehicle should bring the measured gap below 35 cm. Follow the wiring guide, especially the ECHO divider.
